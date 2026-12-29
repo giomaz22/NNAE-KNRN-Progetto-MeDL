@@ -1,0 +1,8 @@
+pretraining, loss TF : [2.9488691e+01 2.9455597e+01 4.3846000e-02 1.0752000e-02]
+pretraining, loss PT : [2.9488691e+01 2.9455597e+01 4.3846000e-02 1.0752000e-02]
+pretraining, max diff pesi dopo 5 epoche: 9.98e-07
+globale, loss TF : [9.011283e+00 9.011076e+00 2.800000e-04 7.200000e-05]
+globale, loss PT : [9.011283e+00 9.011076e+00 2.800000e-04 7.200000e-05]
+globale, max diff pesi dopo 5 epoche: 3.38e-05
+latente: max diff 1.31e-06; errore di ricostruzione: max diff 2.24e-08
+ESITO: EQUIVALENTE

@@ -9,3 +9,6 @@ data/STL10/
 
 # log dei run lunghi
 results/*.log
+
+# Ambienti virtuali Python
+.venv_tf/

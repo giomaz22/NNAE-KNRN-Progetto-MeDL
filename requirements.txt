@@ -1,0 +1,12 @@
+# Librerie principali (PyTorch come nelle esercitazioni del corso)
+torch>=2.4
+numpy
+scikit-learn
+scipy
+pandas
+matplotlib
+tqdm
+# kNN "largest" come baseline, stessa implementazione usata dagli autori
+pyod
+# notebook
+jupyter

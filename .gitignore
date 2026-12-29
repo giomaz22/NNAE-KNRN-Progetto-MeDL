@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# dataset grandi: si scaricano con data/scarica_dataset.py
+data/fashion_mnist/
+data/STL10/
+
+# log dei run lunghi
+results/*.log

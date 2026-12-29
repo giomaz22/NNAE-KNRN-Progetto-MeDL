@@ -1,0 +1,50 @@
+{"param": "k", "value": 25, "seed": -1, "auc_knn": 0.9179869420027253, "ap_knn": 0.6175158942435023}
+{"param": "k", "value": 50, "seed": -1, "auc_knn": 0.9685043202204285, "ap_knn": 0.6809754133139578}
+{"param": "k", "value": 100, "seed": -1, "auc_knn": 0.9671303853007682, "ap_knn": 0.6793307462016175}
+{"param": "k", "value": 150, "seed": -1, "auc_knn": 0.964545366058192, "ap_knn": 0.6692647305290301}
+{"param": "k", "value": 200, "seed": -1, "auc_knn": 0.9621849683283666, "ap_knn": 0.6614490646435286}
+{"param": "k", "value": 25, "seed": 0, "auc_ae_knn": 0.7556754368888424, "ap_ae_knn": 0.3846129459329114}
+{"param": "k", "value": 50, "seed": 0, "auc_ae_knn": 0.9151679420177001, "ap_ae_knn": 0.5794902427918611}
+{"param": "k", "value": 100, "seed": 0, "auc_ae_knn": 0.9442994803755671, "ap_ae_knn": 0.6909366482209092}
+{"param": "k", "value": 150, "seed": 0, "auc_ae_knn": 0.9499281211159197, "ap_ae_knn": 0.7489117089551763}
+{"param": "k", "value": 200, "seed": 0, "auc_ae_knn": 0.9492355381182708, "ap_ae_knn": 0.7577330822790335}
+{"param": "k", "value": 25, "seed": 1, "auc_ae_knn": 0.6804590514982255, "ap_ae_knn": 0.27839652615482846}
+{"param": "k", "value": 50, "seed": 1, "auc_ae_knn": 0.8712020245885683, "ap_ae_knn": 0.4177681505371035}
+{"param": "k", "value": 100, "seed": 1, "auc_ae_knn": 0.923321702930562, "ap_ae_knn": 0.5914893053420526}
+{"param": "k", "value": 150, "seed": 1, "auc_ae_knn": 0.9364601895805567, "ap_ae_knn": 0.677671564640369}
+{"param": "k", "value": 200, "seed": 1, "auc_ae_knn": 0.9400035939442041, "ap_ae_knn": 0.7048986723024018}
+{"param": "k", "value": 25, "seed": 2, "auc_ae_knn": 0.6638277003249524, "ap_ae_knn": 0.2889258743597073}
+{"param": "k", "value": 50, "seed": 2, "auc_ae_knn": 0.8735249853996017, "ap_ae_knn": 0.4452088335512877}
+{"param": "k", "value": 100, "seed": 2, "auc_ae_knn": 0.9345153416493209, "ap_ae_knn": 0.6565512354416618}
+{"param": "k", "value": 150, "seed": 2, "auc_ae_knn": 0.9368457898441126, "ap_ae_knn": 0.7247854098915076}
+{"param": "k", "value": 200, "seed": 2, "auc_ae_knn": 0.9324038994294614, "ap_ae_knn": 0.729146493067467}
+{"param": "k", "value": 25, "seed": 0, "K": 25, "m": 4, "auc_nnae_knn": 0.9232767786280117, "auc_nnae_knrn": 0.9526610161877237, "ap_nnae_knn": 0.5523307609688612, "ap_nnae_knrn": 0.628036604810321}
+{"param": "k", "value": 50, "seed": 0, "K": 50, "m": 4, "auc_nnae_knn": 0.9592686323544827, "auc_nnae_knrn": 0.9825955764536756, "ap_nnae_knn": 0.8361061888398128, "ap_nnae_knrn": 0.8500143959318751}
+{"param": "k", "value": 100, "seed": 0, "K": 100, "m": 4, "auc_nnae_knn": 0.9603580466913251, "auc_nnae_knrn": 0.980034891208314, "ap_nnae_knn": 0.8105690783525776, "ap_nnae_knrn": 0.8307636477528502}
+{"param": "k", "value": 150, "seed": 0, "K": 150, "m": 4, "auc_nnae_knn": 0.9504297758277304, "auc_nnae_knrn": 0.9804803905419369, "ap_nnae_knn": 0.8245973968192305, "ap_nnae_knrn": 0.8654077500579934}
+{"param": "k", "value": 200, "seed": 0, "K": 200, "m": 4, "auc_nnae_knn": 0.9458025726650593, "auc_nnae_knrn": 0.9749958819389329, "ap_nnae_knn": 0.8194579779271587, "ap_nnae_knrn": 0.8433034015634289}
+{"param": "k", "value": 25, "seed": 1, "K": 25, "m": 4, "auc_nnae_knn": 0.9370984890459576, "auc_nnae_knrn": 0.9592012459006574, "ap_nnae_knn": 0.5846629216674097, "ap_nnae_knrn": 0.6364598199454871}
+{"param": "k", "value": 50, "seed": 1, "K": 50, "m": 4, "auc_nnae_knn": 0.9570149298432141, "auc_nnae_knrn": 0.9780657092798635, "ap_nnae_knn": 0.7957882409931987, "ap_nnae_knrn": 0.8242562148218849}
+{"param": "k", "value": 100, "seed": 1, "K": 100, "m": 4, "auc_nnae_knn": 0.9584749696760957, "auc_nnae_knrn": 0.9823035684870993, "ap_nnae_knn": 0.8706661831177905, "ap_nnae_knrn": 0.8865895158178351}
+{"param": "k", "value": 150, "seed": 1, "K": 150, "m": 4, "auc_nnae_knn": 0.9665201635244612, "auc_nnae_knrn": 0.982318543254616, "ap_nnae_knn": 0.8680228683670801, "ap_nnae_knrn": 0.8777402684492849}
+{"param": "k", "value": 200, "seed": 1, "K": 200, "m": 4, "auc_nnae_knn": 0.9630984291468875, "auc_nnae_knrn": 0.9824495724703874, "ap_nnae_knn": 0.8684671176857088, "ap_nnae_knrn": 0.8857959110511184}
+{"param": "k", "value": 25, "seed": 2, "K": 25, "m": 4, "auc_nnae_knn": 0.9261856272181376, "auc_nnae_knrn": 0.9446832087931835, "ap_nnae_knn": 0.5292624298443829, "ap_nnae_knrn": 0.5970083242180869}
+{"param": "k", "value": 50, "seed": 2, "K": 50, "m": 4, "auc_nnae_knn": 0.9522866469998053, "auc_nnae_knrn": 0.975426406505039, "ap_nnae_knn": 0.7883184790485793, "ap_nnae_knrn": 0.8188197127734425}
+{"param": "k", "value": 100, "seed": 2, "K": 100, "m": 4, "auc_nnae_knn": 0.9601259377948158, "auc_nnae_knrn": 0.9807836295841507, "ap_nnae_knn": 0.8504818508039144, "ap_nnae_knrn": 0.8681014731645531}
+{"param": "k", "value": 150, "seed": 2, "K": 150, "m": 4, "auc_nnae_knn": 0.964944069243325, "auc_nnae_knrn": 0.9825244463079711, "ap_nnae_knn": 0.8792193146454536, "ap_nnae_knrn": 0.8972562253220143}
+{"param": "k", "value": 200, "seed": 2, "K": 200, "m": 4, "auc_nnae_knn": 0.9566143548121414, "auc_nnae_knrn": 0.9808996840324054, "ap_nnae_knn": 0.8588375214125838, "ap_nnae_knrn": 0.891891844638173}
+{"param": "m", "value": 1, "seed": 0, "K": 100, "m": 1, "auc_nnae_knn": 0.9747188487398732, "auc_nnae_knrn": 0.9896674104134533, "ap_nnae_knn": 0.8803134786706466, "ap_nnae_knrn": 0.8874638149618969}
+{"param": "m", "value": 2, "seed": 0, "K": 100, "m": 2, "auc_nnae_knn": 0.950893993620749, "auc_nnae_knrn": 0.9792973839081149, "ap_nnae_knn": 0.7929001820141623, "ap_nnae_knrn": 0.833891774814598}
+{"param": "m", "value": 3, "seed": 0, "K": 100, "m": 3, "auc_nnae_knn": 0.9425305859626529, "auc_nnae_knrn": 0.9743369921681966, "ap_nnae_knn": 0.8184314306349982, "ap_nnae_knrn": 0.8358087741175776}
+{"param": "m", "value": 4, "seed": 0, "K": 100, "m": 4, "auc_nnae_knn": 0.9603580466913251, "auc_nnae_knrn": 0.980034891208314, "ap_nnae_knn": 0.8105690783525776, "ap_nnae_knrn": 0.8307636477528502}
+{"param": "m", "value": 5, "seed": 0, "K": 100, "m": 5, "auc_nnae_knn": 0.9592611449707243, "auc_nnae_knrn": 0.9810718938588479, "ap_nnae_knn": 0.8266970915941257, "ap_nnae_knrn": 0.8474521101984817}
+{"param": "m", "value": 1, "seed": 1, "K": 100, "m": 1, "auc_nnae_knn": 0.971675227242097, "auc_nnae_knrn": 0.9867997424339987, "ap_nnae_knn": 0.8601571623962904, "ap_nnae_knrn": 0.877298808654142}
+{"param": "m", "value": 2, "seed": 1, "K": 100, "m": 2, "auc_nnae_knn": 0.9821931295766634, "auc_nnae_knrn": 0.9906782072208329, "ap_nnae_knn": 0.8994653713198395, "ap_nnae_knrn": 0.9037968886775635}
+{"param": "m", "value": 3, "seed": 1, "K": 100, "m": 3, "auc_nnae_knn": 0.9532113388939637, "auc_nnae_knrn": 0.9789117836445589, "ap_nnae_knn": 0.7467216368125563, "ap_nnae_knrn": 0.7950060608502861}
+{"param": "m", "value": 4, "seed": 1, "K": 100, "m": 4, "auc_nnae_knn": 0.9584749696760957, "auc_nnae_knrn": 0.9823035684870993, "ap_nnae_knn": 0.8706661831177905, "ap_nnae_knrn": 0.8865895158178351}
+{"param": "m", "value": 5, "seed": 1, "K": 100, "m": 5, "auc_nnae_knn": 0.963811602449872, "auc_nnae_knrn": 0.9844150107069587, "ap_nnae_knn": 0.8758540768686792, "ap_nnae_knrn": 0.8886953495344538}
+{"param": "m", "value": 1, "seed": 2, "K": 100, "m": 1, "auc_nnae_knn": 0.9495574956198805, "auc_nnae_knrn": 0.9804317225475074, "ap_nnae_knn": 0.8420281219648574, "ap_nnae_knrn": 0.8090398472163585}
+{"param": "m", "value": 2, "seed": 2, "K": 100, "m": 2, "auc_nnae_knn": 0.9536156576169155, "auc_nnae_knrn": 0.9753215831324218, "ap_nnae_knn": 0.7944258973453988, "ap_nnae_knrn": 0.8236963799877814}
+{"param": "m", "value": 3, "seed": 2, "K": 100, "m": 3, "auc_nnae_knn": 0.9725175579149135, "auc_nnae_knrn": 0.9887801554380868, "ap_nnae_knn": 0.9049848409471679, "ap_nnae_knrn": 0.9215085540365819}
+{"param": "m", "value": 4, "seed": 2, "K": 100, "m": 4, "auc_nnae_knn": 0.9601259377948158, "auc_nnae_knrn": 0.9807836295841507, "ap_nnae_knn": 0.8504818508039144, "ap_nnae_knrn": 0.8681014731645531}
+{"param": "m", "value": 5, "seed": 2, "K": 100, "m": 5, "auc_nnae_knn": 0.9457801105137842, "auc_nnae_knrn": 0.9735395857979305, "ap_nnae_knn": 0.7964665452485955, "ap_nnae_knrn": 0.8038149497935808}

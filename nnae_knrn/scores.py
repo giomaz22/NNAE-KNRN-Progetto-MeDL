@@ -49,3 +49,15 @@ def auc(y: np.ndarray, score: np.ndarray) -> float:
 def ap(y: np.ndarray, score: np.ndarray) -> float:
     """Average Precision (PR-AUC); per uno score casuale vale la quota di outlier."""
     return float(average_precision_score(y, score))
+
+
+def neighbor_overlap(original: np.ndarray, latent: np.ndarray, k: int = 10) -> np.ndarray:
+    """Per ogni punto: frazione dei suoi k vicini nello spazio originale che restano tra i k vicini nel latente.
+
+    E' una misura numerica di quanto un autoencoder conserva i vicinati: la Fig. 1 del paper lo
+    mostra solo con un esempio. 1 = vicinato conservato del tutto, circa k/n = scelto a caso.
+    Si escludono i punti stessi (colonna 0 dei vicini).
+    """
+    idx_o = NearestNeighbors(n_neighbors=k + 1).fit(original).kneighbors(original)[1][:, 1:]
+    idx_l = NearestNeighbors(n_neighbors=k + 1).fit(latent).kneighbors(latent)[1][:, 1:]
+    return np.array([len(set(a) & set(b)) / k for a, b in zip(idx_o, idx_l)])

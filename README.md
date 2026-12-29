@@ -1,6 +1,6 @@
 # Outlier detection con NNAE+KNRN
 
-Progetto di Machine e Deep Learning (a.a. 2026/2027), gruppo 18: Giovanni Antonio Mazzei e Giuseppe Pio Schipano.
+Progetto di Machine e Deep Learning (a.a. 2026/2027): Giovanni Antonio Mazzei e Giuseppe Pio Schipano.
 
 Replica ed estensione di Liu et al., *Combining KNN with AutoEncoder for Outlier Detection*,
 Journal of Computer Science and Technology 39(5), 2024. Codice originale (TensorFlow 1):

@@ -12,3 +12,6 @@ results/*.log
 
 # Ambienti virtuali Python
 .venv_tf/
+
+# scenari HAR generati da data/har/prepara_har.py
+data/har_dim/

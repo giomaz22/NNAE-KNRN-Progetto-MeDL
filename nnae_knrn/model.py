@@ -165,13 +165,15 @@ def train_stage(loss_fn, params, loader, epochs, learning_rate, device, desc="",
 
 
 def train_nnae(data_nn: np.ndarray, dims: list[int], m: int, cfg: TrainConfig, seed: int,
-               device=None, return_history=False):
+               device=None, return_history=False, return_model=False):
     """Addestra NNAE come NNAEDimReduction di nnae3.py.
 
     data_nn: tensore (n, 2m+1, d) costruito da neighbors.build_neighbor_tensor.
     Fasi: pretraining per depth = 1..L-1 (si allenano solo i pesi del layer nuovo),
     poi training globale su tutti i parametri. Su Cardio con L=3: 3 fasi x 300 epoche.
-    Ritorna (latente, errore di ricostruzione per punto[, history per fase]).
+    Ritorna (latente, errore di ricostruzione per punto[, history per fase][, modello]).
+    return_model=True serve al protocollo induttivo della contaminazione: la rete addestrata
+    sul training viene poi applicata a punti che non ha mai visto (encode_and_error).
     """
     device = device or default_device()
     gen = torch.Generator().manual_seed(seed)   # stesso seed -> stessi pesi iniziali su ogni macchina
@@ -200,10 +202,26 @@ def train_nnae(data_nn: np.ndarray, dims: list[int], m: int, cfg: TrainConfig, s
         z = model.encode(x)
         re = torch.mean((x - model.decode(z)) ** 2, dim=1)   # errore di ricostruzione per punto
     out = (z.cpu().numpy(), re.cpu().numpy())
-    return out + (histories,) if return_history else out
+    out = out + (histories,) if return_history else out
+    return out + (model,) if return_model else out
 
 
-def train_ae(data: np.ndarray, dims: list[int], cfg: TrainConfig, seed: int, device=None, return_history=False):
+def encode_and_error(model: TiedAutoencoder, X: np.ndarray):
+    """Applica una rete gia' addestrata a punti nuovi: ritorna latente ed errore di ricostruzione.
+
+    Nel paper non serve, perche' si valuta sugli stessi dati dell'addestramento (trasduttivo).
+    Noi la usiamo per il test set della contaminazione, che la rete non vede mai.
+    """
+    dev = next(model.parameters()).device
+    with torch.no_grad():
+        x = torch.as_tensor(X, dtype=torch.float32, device=dev)
+        z = model.encode(x)
+        re = torch.mean((x - model.decode(z)) ** 2, dim=1)
+    return z.cpu().numpy(), re.cpu().numpy()
+
+
+def train_ae(data: np.ndarray, dims: list[int], cfg: TrainConfig, seed: int, device=None, return_history=False,
+             return_model=False):
     """Autoencoder classico (solo ricostruzione) come AutoEncoderDimReduction di ae.py.
 
     Serve per le baseline AutoEncoder-RE e AE+kNN. Come nel codice originale il pretraining
@@ -236,4 +254,5 @@ def train_ae(data: np.ndarray, dims: list[int], cfg: TrainConfig, seed: int, dev
         z = model.encode(Xd)
         re = torch.mean((Xd - model.decode(z)) ** 2, dim=1)
     out = (z.cpu().numpy(), re.cpu().numpy())
-    return out + (histories,) if return_history else out
+    out = out + (histories,) if return_history else out
+    return out + (model,) if return_model else out

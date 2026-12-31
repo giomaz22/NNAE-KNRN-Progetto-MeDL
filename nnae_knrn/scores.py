@@ -61,3 +61,25 @@ def neighbor_overlap(original: np.ndarray, latent: np.ndarray, k: int = 10) -> n
     idx_o = NearestNeighbors(n_neighbors=k + 1).fit(original).kneighbors(original)[1][:, 1:]
     idx_l = NearestNeighbors(n_neighbors=k + 1).fit(latent).kneighbors(latent)[1][:, 1:]
     return np.array([len(set(a) & set(b)) / k for a, b in zip(idx_o, idx_l)])
+
+
+# --- Protocollo induttivo (contaminazione): score per punti che la rete non ha visto ---
+
+def knrn_score_induttivo(lat_train: np.ndarray, re_train: np.ndarray, lat_new: np.ndarray,
+                         re_new: np.ndarray, k: int) -> np.ndarray:
+    """KNRN per punti nuovi. Non c'e' nel paper: l'adattamento e' una nostra scelta.
+
+    - k-distance: distanza dal k-esimo vicino tra i punti di TRAINING nel latente
+      (il punto nuovo non fa parte del riferimento, quindi non conta se stesso);
+    - errore normalizzato con min e max del TRAINING: un'anomalia mai vista puo' avere errore
+      piu' alto del massimo di training, quindi qui il fattore puo' superare e.
+    """
+    nbrs = NearestNeighbors(n_neighbors=k, algorithm="ball_tree").fit(lat_train)
+    kd = nbrs.kneighbors(lat_new)[0][:, -1]
+    factor = np.exp((re_new - re_train.min()) / (re_train.max() - re_train.min()))
+    return kd * factor
+
+
+def knn_score_induttivo(train: np.ndarray, new: np.ndarray, k: int) -> np.ndarray:
+    """kNN per punti nuovi: distanza dal k-esimo vicino tra i punti di training."""
+    return NearestNeighbors(n_neighbors=k).fit(train).kneighbors(new)[0][:, -1]

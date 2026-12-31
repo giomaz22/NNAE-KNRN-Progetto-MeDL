@@ -1,0 +1,325 @@
+{"dataset":"cardio","seed":0,"metodo":"originale","tau":0.25,"auc":0.9611370503,"ap":0.7246837875}
+{"dataset":"cardio","seed":0,"metodo":"originale","tau":0.5,"auc":0.9611370503,"ap":0.7246837875}
+{"dataset":"cardio","seed":0,"metodo":"originale","tau":1.0,"auc":0.9611370503,"ap":0.7246837875}
+{"dataset":"cardio","seed":0,"metodo":"originale","tau":2.0,"auc":0.9611370503,"ap":0.7246837875}
+{"dataset":"cardio","seed":0,"metodo":"originale","tau":4.0,"auc":0.9611370503,"ap":0.7246837875}
+{"dataset":"cardio","seed":0,"metodo":"permutati","tau":0.25,"auc":0.9688135128,"ap":0.7669689874}
+{"dataset":"cardio","seed":0,"metodo":"permutati","tau":0.5,"auc":0.9688135128,"ap":0.7669689874}
+{"dataset":"cardio","seed":0,"metodo":"permutati","tau":1.0,"auc":0.9688135128,"ap":0.7669689874}
+{"dataset":"cardio","seed":0,"metodo":"permutati","tau":2.0,"auc":0.9688135128,"ap":0.7669689874}
+{"dataset":"cardio","seed":0,"metodo":"permutati","tau":4.0,"auc":0.9688135128,"ap":0.7669689874}
+{"dataset":"cardio","seed":0,"metodo":"uniforme","tau":0.25,"auc":0.9689748695,"ap":0.767295819}
+{"dataset":"cardio","seed":0,"metodo":"uniforme","tau":0.5,"auc":0.9689748695,"ap":0.767295819}
+{"dataset":"cardio","seed":0,"metodo":"uniforme","tau":1.0,"auc":0.9689748695,"ap":0.767295819}
+{"dataset":"cardio","seed":0,"metodo":"uniforme","tau":2.0,"auc":0.9689748695,"ap":0.767295819}
+{"dataset":"cardio","seed":0,"metodo":"uniforme","tau":4.0,"auc":0.9689748695,"ap":0.767295819}
+{"dataset":"cardio","seed":0,"metodo":"pesi da errore","tau":0.25,"auc":0.9201112332,"ap":0.6181385384}
+{"dataset":"cardio","seed":0,"metodo":"pesi da errore","tau":0.5,"auc":0.9492069486,"ap":0.6997020114}
+{"dataset":"cardio","seed":0,"metodo":"pesi da errore","tau":4.0,"auc":0.9645873386,"ap":0.7750817225}
+{"dataset":"cardio","seed":0,"metodo":"pesi da errore","tau":1.0,"auc":0.9627883823,"ap":0.7610797832}
+{"dataset":"cardio","seed":0,"metodo":"pesi da errore","tau":2.0,"auc":0.9669767921,"ap":0.78724157}
+{"dataset":"cardio","seed":1,"metodo":"originale","tau":0.25,"auc":0.9691018951,"ap":0.7764992862}
+{"dataset":"cardio","seed":1,"metodo":"originale","tau":0.5,"auc":0.9691018951,"ap":0.7764992862}
+{"dataset":"cardio","seed":1,"metodo":"originale","tau":1.0,"auc":0.9691018951,"ap":0.7764992862}
+{"dataset":"cardio","seed":1,"metodo":"originale","tau":2.0,"auc":0.9691018951,"ap":0.7764992862}
+{"dataset":"cardio","seed":1,"metodo":"originale","tau":4.0,"auc":0.9691018951,"ap":0.7764992862}
+{"dataset":"cardio","seed":1,"metodo":"uniforme","tau":0.25,"auc":0.9668188684,"ap":0.7542541675}
+{"dataset":"cardio","seed":1,"metodo":"uniforme","tau":0.5,"auc":0.9668188684,"ap":0.7542541675}
+{"dataset":"cardio","seed":1,"metodo":"uniforme","tau":1.0,"auc":0.9668188684,"ap":0.7542541675}
+{"dataset":"cardio","seed":1,"metodo":"uniforme","tau":2.0,"auc":0.9668188684,"ap":0.7542541675}
+{"dataset":"cardio","seed":1,"metodo":"uniforme","tau":4.0,"auc":0.9668188684,"ap":0.7542541675}
+{"dataset":"cardio","seed":1,"metodo":"permutati","tau":0.25,"auc":0.9683569074,"ap":0.7617021223}
+{"dataset":"cardio","seed":1,"metodo":"permutati","tau":0.5,"auc":0.9683569074,"ap":0.7617021223}
+{"dataset":"cardio","seed":1,"metodo":"permutati","tau":1.0,"auc":0.9683569074,"ap":0.7617021223}
+{"dataset":"cardio","seed":1,"metodo":"permutati","tau":2.0,"auc":0.9683569074,"ap":0.7617021223}
+{"dataset":"cardio","seed":1,"metodo":"permutati","tau":4.0,"auc":0.9683569074,"ap":0.7617021223}
+{"dataset":"cardio","seed":1,"metodo":"pesi da errore","tau":0.25,"auc":0.9338025268,"ap":0.627932646}
+{"dataset":"cardio","seed":1,"metodo":"pesi da errore","tau":0.5,"auc":0.9403117275,"ap":0.6430616709}
+{"dataset":"cardio","seed":1,"metodo":"pesi da errore","tau":1.0,"auc":0.955929003,"ap":0.681193337}
+{"dataset":"cardio","seed":1,"metodo":"pesi da errore","tau":2.0,"auc":0.9697953859,"ap":0.7765698838}
+{"dataset":"cardio","seed":1,"metodo":"pesi da errore","tau":4.0,"auc":0.9734138973,"ap":0.8073053858}
+{"dataset":"cardio","seed":2,"metodo":"originale","tau":0.25,"auc":0.9622116177,"ap":0.7216813588}
+{"dataset":"cardio","seed":2,"metodo":"originale","tau":0.5,"auc":0.9622116177,"ap":0.7216813588}
+{"dataset":"cardio","seed":2,"metodo":"originale","tau":1.0,"auc":0.9622116177,"ap":0.7216813588}
+{"dataset":"cardio","seed":2,"metodo":"originale","tau":2.0,"auc":0.9622116177,"ap":0.7216813588}
+{"dataset":"cardio","seed":2,"metodo":"originale","tau":4.0,"auc":0.9622116177,"ap":0.7216813588}
+{"dataset":"cardio","seed":2,"metodo":"uniforme","tau":0.25,"auc":0.9638766822,"ap":0.7521126769}
+{"dataset":"cardio","seed":2,"metodo":"uniforme","tau":0.5,"auc":0.9638766822,"ap":0.7521126769}
+{"dataset":"cardio","seed":2,"metodo":"uniforme","tau":1.0,"auc":0.9638766822,"ap":0.7521126769}
+{"dataset":"cardio","seed":2,"metodo":"uniforme","tau":2.0,"auc":0.9638766822,"ap":0.7521126769}
+{"dataset":"cardio","seed":2,"metodo":"uniforme","tau":4.0,"auc":0.9638766822,"ap":0.7521126769}
+{"dataset":"cardio","seed":2,"metodo":"permutati","tau":0.25,"auc":0.9630836309,"ap":0.7516558676}
+{"dataset":"cardio","seed":2,"metodo":"permutati","tau":0.5,"auc":0.9630836309,"ap":0.7516558676}
+{"dataset":"cardio","seed":2,"metodo":"permutati","tau":1.0,"auc":0.9630836309,"ap":0.7516558676}
+{"dataset":"cardio","seed":2,"metodo":"permutati","tau":2.0,"auc":0.9630836309,"ap":0.7516558676}
+{"dataset":"cardio","seed":2,"metodo":"permutati","tau":4.0,"auc":0.9630836309,"ap":0.7516558676}
+{"dataset":"cardio","seed":2,"metodo":"pesi da errore","tau":0.25,"auc":0.8840531447,"ap":0.5620402183}
+{"dataset":"cardio","seed":2,"metodo":"pesi da errore","tau":0.5,"auc":0.9336823675,"ap":0.6397917951}
+{"dataset":"cardio","seed":3,"metodo":"originale","tau":0.25,"auc":0.9574292777,"ap":0.7077642719}
+{"dataset":"cardio","seed":3,"metodo":"originale","tau":0.5,"auc":0.9574292777,"ap":0.7077642719}
+{"dataset":"cardio","seed":3,"metodo":"originale","tau":1.0,"auc":0.9574292777,"ap":0.7077642719}
+{"dataset":"cardio","seed":3,"metodo":"originale","tau":2.0,"auc":0.9574292777,"ap":0.7077642719}
+{"dataset":"cardio","seed":3,"metodo":"originale","tau":4.0,"auc":0.9574292777,"ap":0.7077642719}
+{"dataset":"cardio","seed":2,"metodo":"pesi da errore","tau":1.0,"auc":0.9564954683,"ap":0.7243151323}
+{"dataset":"cardio","seed":2,"metodo":"pesi da errore","tau":2.0,"auc":0.9595715463,"ap":0.7404614879}
+{"dataset":"cardio","seed":2,"metodo":"pesi da errore","tau":4.0,"auc":0.9637050261,"ap":0.7611136955}
+{"dataset":"cardio","seed":3,"metodo":"uniforme","tau":0.25,"auc":0.9527739632,"ap":0.65178404}
+{"dataset":"cardio","seed":3,"metodo":"uniforme","tau":0.5,"auc":0.9527739632,"ap":0.65178404}
+{"dataset":"cardio","seed":3,"metodo":"uniforme","tau":1.0,"auc":0.9527739632,"ap":0.65178404}
+{"dataset":"cardio","seed":3,"metodo":"uniforme","tau":2.0,"auc":0.9527739632,"ap":0.65178404}
+{"dataset":"cardio","seed":3,"metodo":"uniforme","tau":4.0,"auc":0.9527739632,"ap":0.65178404}
+{"dataset":"cardio","seed":3,"metodo":"permutati","tau":0.25,"auc":0.9536700082,"ap":0.6500098669}
+{"dataset":"cardio","seed":3,"metodo":"permutati","tau":0.5,"auc":0.9536700082,"ap":0.6500098669}
+{"dataset":"cardio","seed":3,"metodo":"permutati","tau":1.0,"auc":0.9536700082,"ap":0.6500098669}
+{"dataset":"cardio","seed":3,"metodo":"permutati","tau":2.0,"auc":0.9536700082,"ap":0.6500098669}
+{"dataset":"cardio","seed":3,"metodo":"permutati","tau":4.0,"auc":0.9536700082,"ap":0.6500098669}
+{"dataset":"cardio","seed":3,"metodo":"pesi da errore","tau":0.25,"auc":0.8946271629,"ap":0.5620156398}
+{"dataset":"cardio","seed":3,"metodo":"pesi da errore","tau":0.5,"auc":0.9280726449,"ap":0.6099587038}
+{"dataset":"cardio","seed":4,"metodo":"originale","tau":0.25,"auc":0.9629634716,"ap":0.7472921197}
+{"dataset":"cardio","seed":4,"metodo":"originale","tau":0.5,"auc":0.9629634716,"ap":0.7472921197}
+{"dataset":"cardio","seed":4,"metodo":"originale","tau":1.0,"auc":0.9629634716,"ap":0.7472921197}
+{"dataset":"cardio","seed":4,"metodo":"originale","tau":2.0,"auc":0.9629634716,"ap":0.7472921197}
+{"dataset":"cardio","seed":4,"metodo":"originale","tau":4.0,"auc":0.9629634716,"ap":0.7472921197}
+{"dataset":"cardio","seed":3,"metodo":"pesi da errore","tau":1.0,"auc":0.9422480088,"ap":0.6367849512}
+{"dataset":"cardio","seed":3,"metodo":"pesi da errore","tau":2.0,"auc":0.9597535018,"ap":0.6994001702}
+{"dataset":"cardio","seed":3,"metodo":"pesi da errore","tau":4.0,"auc":0.9620262291,"ap":0.7299463955}
+{"dataset":"cardio","seed":4,"metodo":"permutati","tau":0.25,"auc":0.9652602307,"ap":0.7181977258}
+{"dataset":"cardio","seed":4,"metodo":"permutati","tau":0.5,"auc":0.9652602307,"ap":0.7181977258}
+{"dataset":"cardio","seed":4,"metodo":"permutati","tau":1.0,"auc":0.9652602307,"ap":0.7181977258}
+{"dataset":"cardio","seed":4,"metodo":"permutati","tau":2.0,"auc":0.9652602307,"ap":0.7181977258}
+{"dataset":"cardio","seed":4,"metodo":"permutati","tau":4.0,"auc":0.9652602307,"ap":0.7181977258}
+{"dataset":"cardio","seed":4,"metodo":"uniforme","tau":0.25,"auc":0.9650576765,"ap":0.7164713673}
+{"dataset":"cardio","seed":4,"metodo":"uniforme","tau":0.5,"auc":0.9650576765,"ap":0.7164713673}
+{"dataset":"cardio","seed":4,"metodo":"uniforme","tau":1.0,"auc":0.9650576765,"ap":0.7164713673}
+{"dataset":"cardio","seed":4,"metodo":"uniforme","tau":2.0,"auc":0.9650576765,"ap":0.7164713673}
+{"dataset":"cardio","seed":4,"metodo":"uniforme","tau":4.0,"auc":0.9650576765,"ap":0.7164713673}
+{"dataset":"cardio","seed":4,"metodo":"pesi da errore","tau":0.25,"auc":0.8923132381,"ap":0.5327852335}
+{"dataset":"cardio","seed":4,"metodo":"pesi da errore","tau":0.5,"auc":0.9462750618,"ap":0.6412137587}
+{"dataset":"cardio","seed":4,"metodo":"pesi da errore","tau":1.0,"auc":0.9575803351,"ap":0.6820366124}
+{"dataset":"cardio","seed":4,"metodo":"pesi da errore","tau":2.0,"auc":0.9585416094,"ap":0.7049593205}
+{"dataset":"cardio","seed":4,"metodo":"pesi da errore","tau":4.0,"auc":0.9590085141,"ap":0.7148505926}
+{"dataset":"USPS","seed":0,"metodo":"originale","tau":0.25,"auc":0.9800348912,"ap":0.8307636478}
+{"dataset":"USPS","seed":0,"metodo":"originale","tau":0.5,"auc":0.9800348912,"ap":0.8307636478}
+{"dataset":"USPS","seed":0,"metodo":"originale","tau":1.0,"auc":0.9800348912,"ap":0.8307636478}
+{"dataset":"USPS","seed":0,"metodo":"originale","tau":2.0,"auc":0.9800348912,"ap":0.8307636478}
+{"dataset":"USPS","seed":0,"metodo":"originale","tau":4.0,"auc":0.9800348912,"ap":0.8307636478}
+{"dataset":"USPS","seed":0,"metodo":"permutati","tau":0.25,"auc":0.9781967385,"ap":0.8015852321}
+{"dataset":"USPS","seed":0,"metodo":"permutati","tau":0.5,"auc":0.9781967385,"ap":0.8015852321}
+{"dataset":"USPS","seed":0,"metodo":"permutati","tau":1.0,"auc":0.9781967385,"ap":0.8015852321}
+{"dataset":"USPS","seed":0,"metodo":"permutati","tau":2.0,"auc":0.9781967385,"ap":0.8015852321}
+{"dataset":"USPS","seed":0,"metodo":"permutati","tau":4.0,"auc":0.9781967385,"ap":0.8015852321}
+{"dataset":"USPS","seed":0,"metodo":"uniforme","tau":0.25,"auc":0.9867473307,"ap":0.8816898811}
+{"dataset":"USPS","seed":0,"metodo":"uniforme","tau":0.5,"auc":0.9867473307,"ap":0.8816898811}
+{"dataset":"USPS","seed":0,"metodo":"uniforme","tau":1.0,"auc":0.9867473307,"ap":0.8816898811}
+{"dataset":"USPS","seed":0,"metodo":"uniforme","tau":2.0,"auc":0.9867473307,"ap":0.8816898811}
+{"dataset":"USPS","seed":0,"metodo":"uniforme","tau":4.0,"auc":0.9867473307,"ap":0.8816898811}
+{"dataset":"USPS","seed":0,"metodo":"pesi da errore","tau":0.25,"auc":0.940999416,"ap":0.6388194758}
+{"dataset":"USPS","seed":0,"metodo":"pesi da errore","tau":0.5,"auc":0.9718511808,"ap":0.7410784678}
+{"dataset":"USPS","seed":0,"metodo":"pesi da errore","tau":2.0,"auc":0.9836475539,"ap":0.8952910004}
+{"dataset":"USPS","seed":0,"metodo":"pesi da errore","tau":1.0,"auc":0.9878330014,"ap":0.9119514195}
+{"dataset":"USPS","seed":0,"metodo":"pesi da errore","tau":4.0,"auc":0.9739813414,"ap":0.8484024017}
+{"dataset":"USPS","seed":1,"metodo":"originale","tau":0.25,"auc":0.9925201036,"ap":0.9292389456}
+{"dataset":"USPS","seed":1,"metodo":"originale","tau":0.5,"auc":0.9925201036,"ap":0.9292389456}
+{"dataset":"USPS","seed":1,"metodo":"originale","tau":1.0,"auc":0.9925201036,"ap":0.9292389456}
+{"dataset":"USPS","seed":1,"metodo":"originale","tau":2.0,"auc":0.9925201036,"ap":0.9292389456}
+{"dataset":"USPS","seed":1,"metodo":"originale","tau":4.0,"auc":0.9925201036,"ap":0.9292389456}
+{"dataset":"USPS","seed":1,"metodo":"uniforme","tau":0.25,"auc":0.9901540904,"ap":0.9118985475}
+{"dataset":"USPS","seed":1,"metodo":"uniforme","tau":0.5,"auc":0.9901540904,"ap":0.9118985475}
+{"dataset":"USPS","seed":1,"metodo":"uniforme","tau":1.0,"auc":0.9901540904,"ap":0.9118985475}
+{"dataset":"USPS","seed":1,"metodo":"uniforme","tau":2.0,"auc":0.9901540904,"ap":0.9118985475}
+{"dataset":"USPS","seed":1,"metodo":"uniforme","tau":4.0,"auc":0.9901540904,"ap":0.9118985475}
+{"dataset":"USPS","seed":1,"metodo":"permutati","tau":0.25,"auc":0.9905509217,"ap":0.9246014002}
+{"dataset":"USPS","seed":1,"metodo":"permutati","tau":0.5,"auc":0.9905509217,"ap":0.9246014002}
+{"dataset":"USPS","seed":1,"metodo":"permutati","tau":1.0,"auc":0.9905509217,"ap":0.9246014002}
+{"dataset":"USPS","seed":1,"metodo":"permutati","tau":2.0,"auc":0.9905509217,"ap":0.9246014002}
+{"dataset":"USPS","seed":1,"metodo":"permutati","tau":4.0,"auc":0.9905509217,"ap":0.9246014002}
+{"dataset":"USPS","seed":1,"metodo":"pesi da errore","tau":0.25,"auc":0.9490371224,"ap":0.6515510634}
+{"dataset":"USPS","seed":1,"metodo":"pesi da errore","tau":0.5,"auc":0.9828913281,"ap":0.8306599965}
+{"dataset":"USPS","seed":1,"metodo":"pesi da errore","tau":1.0,"auc":0.9906257955,"ap":0.9158761644}
+{"dataset":"USPS","seed":2,"metodo":"originale","tau":0.25,"auc":0.9807836296,"ap":0.8681014732}
+{"dataset":"USPS","seed":2,"metodo":"originale","tau":0.5,"auc":0.9807836296,"ap":0.8681014732}
+{"dataset":"USPS","seed":2,"metodo":"originale","tau":1.0,"auc":0.9807836296,"ap":0.8681014732}
+{"dataset":"USPS","seed":2,"metodo":"originale","tau":2.0,"auc":0.9807836296,"ap":0.8681014732}
+{"dataset":"USPS","seed":2,"metodo":"originale","tau":4.0,"auc":0.9807836296,"ap":0.8681014732}
+{"dataset":"USPS","seed":1,"metodo":"pesi da errore","tau":2.0,"auc":0.9941224037,"ap":0.9436385837}
+{"dataset":"USPS","seed":1,"metodo":"pesi da errore","tau":4.0,"auc":0.9939352192,"ap":0.9549274978}
+{"dataset":"USPS","seed":2,"metodo":"uniforme","tau":0.25,"auc":0.9834790877,"ap":0.833659675}
+{"dataset":"USPS","seed":2,"metodo":"uniforme","tau":0.5,"auc":0.9834790877,"ap":0.833659675}
+{"dataset":"USPS","seed":2,"metodo":"uniforme","tau":1.0,"auc":0.9834790877,"ap":0.833659675}
+{"dataset":"USPS","seed":2,"metodo":"uniforme","tau":2.0,"auc":0.9834790877,"ap":0.833659675}
+{"dataset":"USPS","seed":2,"metodo":"uniforme","tau":4.0,"auc":0.9834790877,"ap":0.833659675}
+{"dataset":"USPS","seed":2,"metodo":"permutati","tau":0.25,"auc":0.9815286243,"ap":0.8091916635}
+{"dataset":"USPS","seed":2,"metodo":"permutati","tau":0.5,"auc":0.9815286243,"ap":0.8091916635}
+{"dataset":"USPS","seed":2,"metodo":"permutati","tau":1.0,"auc":0.9815286243,"ap":0.8091916635}
+{"dataset":"USPS","seed":2,"metodo":"permutati","tau":2.0,"auc":0.9815286243,"ap":0.8091916635}
+{"dataset":"USPS","seed":2,"metodo":"permutati","tau":4.0,"auc":0.9815286243,"ap":0.8091916635}
+{"dataset":"USPS","seed":2,"metodo":"pesi da errore","tau":0.25,"auc":0.9512009764,"ap":0.6380224007}
+{"dataset":"USPS","seed":2,"metodo":"pesi da errore","tau":0.5,"auc":0.9739551356,"ap":0.7846928719}
+{"dataset":"waveform_noise","seed":0,"metodo":"originale","tau":0.25,"auc":0.8245348118,"ap":0.5260768259}
+{"dataset":"waveform_noise","seed":0,"metodo":"originale","tau":0.5,"auc":0.8245348118,"ap":0.5260768259}
+{"dataset":"waveform_noise","seed":0,"metodo":"originale","tau":1.0,"auc":0.8245348118,"ap":0.5260768259}
+{"dataset":"waveform_noise","seed":0,"metodo":"originale","tau":2.0,"auc":0.8245348118,"ap":0.5260768259}
+{"dataset":"waveform_noise","seed":0,"metodo":"originale","tau":4.0,"auc":0.8245348118,"ap":0.5260768259}
+{"dataset":"waveform_noise","seed":0,"metodo":"uniforme","tau":0.25,"auc":0.9409897423,"ap":0.8686158743}
+{"dataset":"waveform_noise","seed":0,"metodo":"uniforme","tau":0.5,"auc":0.9409897423,"ap":0.8686158743}
+{"dataset":"waveform_noise","seed":0,"metodo":"uniforme","tau":1.0,"auc":0.9409897423,"ap":0.8686158743}
+{"dataset":"waveform_noise","seed":0,"metodo":"uniforme","tau":2.0,"auc":0.9409897423,"ap":0.8686158743}
+{"dataset":"waveform_noise","seed":0,"metodo":"uniforme","tau":4.0,"auc":0.9409897423,"ap":0.8686158743}
+{"dataset":"waveform_noise","seed":0,"metodo":"permutati","tau":0.25,"auc":0.9404778525,"ap":0.8688422073}
+{"dataset":"waveform_noise","seed":0,"metodo":"permutati","tau":0.5,"auc":0.9404778525,"ap":0.8688422073}
+{"dataset":"waveform_noise","seed":0,"metodo":"permutati","tau":1.0,"auc":0.9404778525,"ap":0.8688422073}
+{"dataset":"waveform_noise","seed":0,"metodo":"permutati","tau":2.0,"auc":0.9404778525,"ap":0.8688422073}
+{"dataset":"waveform_noise","seed":0,"metodo":"permutati","tau":4.0,"auc":0.9404778525,"ap":0.8688422073}
+{"dataset":"USPS","seed":2,"metodo":"pesi da errore","tau":1.0,"auc":0.9784513095,"ap":0.7973276735}
+{"dataset":"waveform_noise","seed":0,"metodo":"pesi da errore","tau":0.25,"auc":0.8823983035,"ap":0.7718111517}
+{"dataset":"USPS","seed":2,"metodo":"pesi da errore","tau":2.0,"auc":0.9865414277,"ap":0.8888755731}
+{"dataset":"USPS","seed":2,"metodo":"pesi da errore","tau":4.0,"auc":0.9808585034,"ap":0.8569884593}
+{"dataset":"waveform_noise","seed":0,"metodo":"pesi da errore","tau":0.5,"auc":0.9474847596,"ap":0.851143714}
+{"dataset":"waveform_noise","seed":0,"metodo":"pesi da errore","tau":1.0,"auc":0.9373001469,"ap":0.8548902523}
+{"dataset":"waveform_noise","seed":0,"metodo":"pesi da errore","tau":2.0,"auc":0.938117841,"ap":0.8570510463}
+{"dataset":"waveform_noise","seed":0,"metodo":"pesi da errore","tau":4.0,"auc":0.9358509005,"ap":0.8752516673}
+{"dataset":"waveform_noise","seed":1,"metodo":"originale","tau":0.25,"auc":0.8441461745,"ap":0.6866951003}
+{"dataset":"waveform_noise","seed":1,"metodo":"originale","tau":0.5,"auc":0.8441461745,"ap":0.6866951003}
+{"dataset":"waveform_noise","seed":1,"metodo":"originale","tau":1.0,"auc":0.8441461745,"ap":0.6866951003}
+{"dataset":"waveform_noise","seed":1,"metodo":"originale","tau":2.0,"auc":0.8441461745,"ap":0.6866951003}
+{"dataset":"waveform_noise","seed":1,"metodo":"originale","tau":4.0,"auc":0.8441461745,"ap":0.6866951003}
+{"dataset":"waveform_noise","seed":1,"metodo":"uniforme","tau":0.25,"auc":0.9383870818,"ap":0.8164777597}
+{"dataset":"waveform_noise","seed":1,"metodo":"uniforme","tau":0.5,"auc":0.9383870818,"ap":0.8164777597}
+{"dataset":"waveform_noise","seed":1,"metodo":"uniforme","tau":1.0,"auc":0.9383870818,"ap":0.8164777597}
+{"dataset":"waveform_noise","seed":1,"metodo":"uniforme","tau":2.0,"auc":0.9383870818,"ap":0.8164777597}
+{"dataset":"waveform_noise","seed":1,"metodo":"uniforme","tau":4.0,"auc":0.9383870818,"ap":0.8164777597}
+{"dataset":"waveform_noise","seed":1,"metodo":"permutati","tau":0.25,"auc":0.9181175751,"ap":0.787333214}
+{"dataset":"waveform_noise","seed":1,"metodo":"permutati","tau":0.5,"auc":0.9181175751,"ap":0.787333214}
+{"dataset":"waveform_noise","seed":1,"metodo":"permutati","tau":1.0,"auc":0.9181175751,"ap":0.787333214}
+{"dataset":"waveform_noise","seed":1,"metodo":"permutati","tau":2.0,"auc":0.9181175751,"ap":0.787333214}
+{"dataset":"waveform_noise","seed":1,"metodo":"permutati","tau":4.0,"auc":0.9181175751,"ap":0.787333214}
+{"dataset":"waveform_noise","seed":1,"metodo":"pesi da errore","tau":0.25,"auc":0.6545475094,"ap":0.1527449082}
+{"dataset":"waveform_noise","seed":1,"metodo":"pesi da errore","tau":0.5,"auc":0.9478936067,"ap":0.864076273}
+{"dataset":"waveform_noise","seed":2,"metodo":"originale","tau":0.25,"auc":0.9071219162,"ap":0.7922449218}
+{"dataset":"waveform_noise","seed":2,"metodo":"originale","tau":0.5,"auc":0.9071219162,"ap":0.7922449218}
+{"dataset":"waveform_noise","seed":2,"metodo":"originale","tau":1.0,"auc":0.9071219162,"ap":0.7922449218}
+{"dataset":"waveform_noise","seed":2,"metodo":"originale","tau":2.0,"auc":0.9071219162,"ap":0.7922449218}
+{"dataset":"waveform_noise","seed":2,"metodo":"originale","tau":4.0,"auc":0.9071219162,"ap":0.7922449218}
+{"dataset":"waveform_noise","seed":1,"metodo":"pesi da errore","tau":1.0,"auc":0.9354919128,"ap":0.8171160639}
+{"dataset":"waveform_noise","seed":1,"metodo":"pesi da errore","tau":2.0,"auc":0.899948811,"ap":0.7262421236}
+{"dataset":"waveform_noise","seed":1,"metodo":"pesi da errore","tau":4.0,"auc":0.8919613357,"ap":0.6984585443}
+{"dataset":"waveform_noise","seed":2,"metodo":"uniforme","tau":0.25,"auc":0.9498647148,"ap":0.8624978325}
+{"dataset":"waveform_noise","seed":2,"metodo":"uniforme","tau":0.5,"auc":0.9498647148,"ap":0.8624978325}
+{"dataset":"waveform_noise","seed":2,"metodo":"uniforme","tau":1.0,"auc":0.9498647148,"ap":0.8624978325}
+{"dataset":"waveform_noise","seed":2,"metodo":"uniforme","tau":2.0,"auc":0.9498647148,"ap":0.8624978325}
+{"dataset":"waveform_noise","seed":2,"metodo":"uniforme","tau":4.0,"auc":0.9498647148,"ap":0.8624978325}
+{"dataset":"waveform_noise","seed":2,"metodo":"permutati","tau":0.25,"auc":0.9496686012,"ap":0.8625727386}
+{"dataset":"waveform_noise","seed":2,"metodo":"permutati","tau":0.5,"auc":0.9496686012,"ap":0.8625727386}
+{"dataset":"waveform_noise","seed":2,"metodo":"permutati","tau":1.0,"auc":0.9496686012,"ap":0.8625727386}
+{"dataset":"waveform_noise","seed":2,"metodo":"permutati","tau":2.0,"auc":0.9496686012,"ap":0.8625727386}
+{"dataset":"waveform_noise","seed":2,"metodo":"permutati","tau":4.0,"auc":0.9496686012,"ap":0.8625727386}
+{"dataset":"waveform_noise","seed":2,"metodo":"pesi da errore","tau":0.5,"auc":0.9444865479,"ap":0.8706788785}
+{"dataset":"waveform_noise","seed":2,"metodo":"pesi da errore","tau":0.25,"auc":0.8297035693,"ap":0.6911376244}
+{"dataset":"waveform_noise","seed":2,"metodo":"pesi da errore","tau":1.0,"auc":0.9481096641,"ap":0.8574388565}
+{"dataset":"waveform_noise","seed":2,"metodo":"pesi da errore","tau":2.0,"auc":0.8893021679,"ap":0.7520388055}
+{"dataset":"waveform_noise","seed":2,"metodo":"pesi da errore","tau":4.0,"auc":0.8012371778,"ap":0.5976845357}
+{"dataset":"waveform_noise","seed":3,"metodo":"originale","tau":0.25,"auc":0.8600912095,"ap":0.6277003692}
+{"dataset":"waveform_noise","seed":3,"metodo":"originale","tau":0.5,"auc":0.8600912095,"ap":0.6277003692}
+{"dataset":"waveform_noise","seed":3,"metodo":"originale","tau":1.0,"auc":0.8600912095,"ap":0.6277003692}
+{"dataset":"waveform_noise","seed":3,"metodo":"originale","tau":2.0,"auc":0.8600912095,"ap":0.6277003692}
+{"dataset":"waveform_noise","seed":3,"metodo":"originale","tau":4.0,"auc":0.8600912095,"ap":0.6277003692}
+{"dataset":"waveform_noise","seed":3,"metodo":"uniforme","tau":0.25,"auc":0.9240475193,"ap":0.7977923788}
+{"dataset":"waveform_noise","seed":3,"metodo":"uniforme","tau":0.5,"auc":0.9240475193,"ap":0.7977923788}
+{"dataset":"waveform_noise","seed":3,"metodo":"uniforme","tau":1.0,"auc":0.9240475193,"ap":0.7977923788}
+{"dataset":"waveform_noise","seed":3,"metodo":"uniforme","tau":2.0,"auc":0.9240475193,"ap":0.7977923788}
+{"dataset":"waveform_noise","seed":3,"metodo":"uniforme","tau":4.0,"auc":0.9240475193,"ap":0.7977923788}
+{"dataset":"waveform_noise","seed":3,"metodo":"permutati","tau":0.25,"auc":0.9244796341,"ap":0.7933582037}
+{"dataset":"waveform_noise","seed":3,"metodo":"permutati","tau":0.5,"auc":0.9244796341,"ap":0.7933582037}
+{"dataset":"waveform_noise","seed":3,"metodo":"permutati","tau":1.0,"auc":0.9244796341,"ap":0.7933582037}
+{"dataset":"waveform_noise","seed":3,"metodo":"permutati","tau":2.0,"auc":0.9244796341,"ap":0.7933582037}
+{"dataset":"waveform_noise","seed":3,"metodo":"permutati","tau":4.0,"auc":0.9244796341,"ap":0.7933582037}
+{"dataset":"waveform_noise","seed":3,"metodo":"pesi da errore","tau":0.25,"auc":0.748598951,"ap":0.3590696542}
+{"dataset":"waveform_noise","seed":3,"metodo":"pesi da errore","tau":0.5,"auc":0.9518757105,"ap":0.8752378438}
+{"dataset":"waveform_noise","seed":3,"metodo":"pesi da errore","tau":1.0,"auc":0.9264839818,"ap":0.8020843188}
+{"dataset":"waveform_noise","seed":3,"metodo":"pesi da errore","tau":2.0,"auc":0.9188920577,"ap":0.8026169302}
+{"dataset":"waveform_noise","seed":4,"metodo":"originale","tau":0.25,"auc":0.5,"ap":0.0991825613}
+{"dataset":"waveform_noise","seed":4,"metodo":"originale","tau":0.5,"auc":0.5,"ap":0.0991825613}
+{"dataset":"waveform_noise","seed":4,"metodo":"originale","tau":1.0,"auc":0.5,"ap":0.0991825613}
+{"dataset":"waveform_noise","seed":4,"metodo":"originale","tau":2.0,"auc":0.5,"ap":0.0991825613}
+{"dataset":"waveform_noise","seed":4,"metodo":"originale","tau":4.0,"auc":0.5,"ap":0.0991825613}
+{"dataset":"waveform_noise","seed":3,"metodo":"pesi da errore","tau":4.0,"auc":0.9027027117,"ap":0.6673364079}
+{"dataset":"waveform_noise","seed":4,"metodo":"uniforme","tau":0.25,"auc":0.9243134361,"ap":0.7719396223}
+{"dataset":"waveform_noise","seed":4,"metodo":"uniforme","tau":0.5,"auc":0.9243134361,"ap":0.7719396223}
+{"dataset":"waveform_noise","seed":4,"metodo":"uniforme","tau":1.0,"auc":0.9243134361,"ap":0.7719396223}
+{"dataset":"waveform_noise","seed":4,"metodo":"uniforme","tau":2.0,"auc":0.9243134361,"ap":0.7719396223}
+{"dataset":"waveform_noise","seed":4,"metodo":"uniforme","tau":4.0,"auc":0.9243134361,"ap":0.7719396223}
+{"dataset":"waveform_noise","seed":4,"metodo":"pesi da errore","tau":0.25,"auc":0.5571288965,"ap":0.106410792}
+{"dataset":"waveform_noise","seed":4,"metodo":"pesi da errore","tau":0.5,"auc":0.9432101474,"ap":0.866691161}
+{"dataset":"waveform_noise","seed":4,"metodo":"permutati","tau":0.25,"auc":0.923578841,"ap":0.7644655411}
+{"dataset":"waveform_noise","seed":4,"metodo":"permutati","tau":0.5,"auc":0.923578841,"ap":0.7644655411}
+{"dataset":"waveform_noise","seed":4,"metodo":"permutati","tau":1.0,"auc":0.923578841,"ap":0.7644655411}
+{"dataset":"waveform_noise","seed":4,"metodo":"permutati","tau":2.0,"auc":0.923578841,"ap":0.7644655411}
+{"dataset":"waveform_noise","seed":4,"metodo":"permutati","tau":4.0,"auc":0.923578841,"ap":0.7644655411}
+{"dataset":"waveform_noise","seed":4,"metodo":"pesi da errore","tau":1.0,"auc":0.9345578801,"ap":0.7976395798}
+{"dataset":"waveform_noise","seed":4,"metodo":"pesi da errore","tau":2.0,"auc":0.9125599144,"ap":0.7474293074}
+{"dataset":"waveform_noise","seed":4,"metodo":"pesi da errore","tau":4.0,"auc":0.8447112476,"ap":0.6876642133}
+{"dataset":"USPS","seed":0,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.9739813414,"ap":0.8484024017}
+{"dataset":"USPS","seed":0,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.9739813414,"ap":0.8484024017}
+{"dataset":"USPS","seed":0,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.9739813414,"ap":0.8484024017}
+{"dataset":"USPS","seed":0,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.9739813414,"ap":0.8484024017}
+{"dataset":"USPS","seed":0,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.9739813414,"ap":0.8484024017}
+{"dataset":"USPS","seed":1,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.9828913281,"ap":0.8306599965}
+{"dataset":"USPS","seed":1,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.9828913281,"ap":0.8306599965}
+{"dataset":"USPS","seed":1,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.9828913281,"ap":0.8306599965}
+{"dataset":"USPS","seed":1,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.9828913281,"ap":0.8306599965}
+{"dataset":"USPS","seed":1,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.9828913281,"ap":0.8306599965}
+{"dataset":"USPS","seed":2,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.9784513095,"ap":0.7973276735}
+{"dataset":"USPS","seed":2,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.9784513095,"ap":0.7973276735}
+{"dataset":"USPS","seed":2,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.9784513095,"ap":0.7973276735}
+{"dataset":"USPS","seed":2,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.9784513095,"ap":0.7973276735}
+{"dataset":"USPS","seed":2,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.9784513095,"ap":0.7973276735}
+{"dataset":"cardio","seed":0,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.9492069486,"ap":0.6997020114}
+{"dataset":"cardio","seed":0,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.9492069486,"ap":0.6997020114}
+{"dataset":"cardio","seed":0,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.9492069486,"ap":0.6997020114}
+{"dataset":"cardio","seed":0,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.9492069486,"ap":0.6997020114}
+{"dataset":"cardio","seed":0,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.9492069486,"ap":0.6997020114}
+{"dataset":"cardio","seed":1,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.9734138973,"ap":0.8073053858}
+{"dataset":"cardio","seed":1,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.9734138973,"ap":0.8073053858}
+{"dataset":"cardio","seed":1,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.9734138973,"ap":0.8073053858}
+{"dataset":"cardio","seed":1,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.9734138973,"ap":0.8073053858}
+{"dataset":"cardio","seed":1,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.9734138973,"ap":0.8073053858}
+{"dataset":"cardio","seed":2,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.9564954683,"ap":0.7243151323}
+{"dataset":"cardio","seed":2,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.9564954683,"ap":0.7243151323}
+{"dataset":"cardio","seed":2,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.9564954683,"ap":0.7243151323}
+{"dataset":"cardio","seed":2,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.9564954683,"ap":0.7243151323}
+{"dataset":"cardio","seed":2,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.9564954683,"ap":0.7243151323}
+{"dataset":"cardio","seed":3,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.8946271629,"ap":0.5620156398}
+{"dataset":"cardio","seed":3,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.8946271629,"ap":0.5620156398}
+{"dataset":"cardio","seed":3,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.8946271629,"ap":0.5620156398}
+{"dataset":"cardio","seed":3,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.8946271629,"ap":0.5620156398}
+{"dataset":"cardio","seed":3,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.8946271629,"ap":0.5620156398}
+{"dataset":"cardio","seed":4,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.9575803351,"ap":0.6820366124}
+{"dataset":"cardio","seed":4,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.9575803351,"ap":0.6820366124}
+{"dataset":"cardio","seed":4,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.9575803351,"ap":0.6820366124}
+{"dataset":"cardio","seed":4,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.9575803351,"ap":0.6820366124}
+{"dataset":"cardio","seed":4,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.9575803351,"ap":0.6820366124}
+{"dataset":"waveform_noise","seed":0,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.8823983035,"ap":0.7718111517}
+{"dataset":"waveform_noise","seed":0,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.8823983035,"ap":0.7718111517}
+{"dataset":"waveform_noise","seed":0,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.8823983035,"ap":0.7718111517}
+{"dataset":"waveform_noise","seed":0,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.8823983035,"ap":0.7718111517}
+{"dataset":"waveform_noise","seed":0,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.8823983035,"ap":0.7718111517}
+{"dataset":"waveform_noise","seed":1,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.899948811,"ap":0.7262421236}
+{"dataset":"waveform_noise","seed":1,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.899948811,"ap":0.7262421236}
+{"dataset":"waveform_noise","seed":1,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.899948811,"ap":0.7262421236}
+{"dataset":"waveform_noise","seed":1,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.899948811,"ap":0.7262421236}
+{"dataset":"waveform_noise","seed":1,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.899948811,"ap":0.7262421236}
+{"dataset":"waveform_noise","seed":2,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.8012371778,"ap":0.5976845357}
+{"dataset":"waveform_noise","seed":2,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.8012371778,"ap":0.5976845357}
+{"dataset":"waveform_noise","seed":2,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.8012371778,"ap":0.5976845357}
+{"dataset":"waveform_noise","seed":2,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.8012371778,"ap":0.5976845357}
+{"dataset":"waveform_noise","seed":2,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.8012371778,"ap":0.5976845357}
+{"dataset":"waveform_noise","seed":3,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.9027027117,"ap":0.6673364079}
+{"dataset":"waveform_noise","seed":3,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.9027027117,"ap":0.6673364079}
+{"dataset":"waveform_noise","seed":3,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.9027027117,"ap":0.6673364079}
+{"dataset":"waveform_noise","seed":3,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.9027027117,"ap":0.6673364079}
+{"dataset":"waveform_noise","seed":3,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.9027027117,"ap":0.6673364079}
+{"dataset":"waveform_noise","seed":4,"metodo":"errore (τ scelto da Z)","tau":0.25,"auc":0.8447112476,"ap":0.6876642133}
+{"dataset":"waveform_noise","seed":4,"metodo":"errore (τ scelto da Z)","tau":0.5,"auc":0.8447112476,"ap":0.6876642133}
+{"dataset":"waveform_noise","seed":4,"metodo":"errore (τ scelto da Z)","tau":1.0,"auc":0.8447112476,"ap":0.6876642133}
+{"dataset":"waveform_noise","seed":4,"metodo":"errore (τ scelto da Z)","tau":2.0,"auc":0.8447112476,"ap":0.6876642133}
+{"dataset":"waveform_noise","seed":4,"metodo":"errore (τ scelto da Z)","tau":4.0,"auc":0.8447112476,"ap":0.6876642133}

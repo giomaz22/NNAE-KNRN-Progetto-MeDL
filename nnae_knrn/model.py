@@ -96,13 +96,16 @@ class TrainConfig:
     verbose: bool = False
 
 
-def nnae_loss(model: TiedAutoencoder, batch: torch.Tensor, m: int, depth: int, regu1: float, regu2: float):
+def nnae_loss(model: TiedAutoencoder, batch: torch.Tensor, m: int, depth: int, regu1: float, regu2: float,
+              neighbor_weights: torch.Tensor | None = None):
     """Loss di NNAE su un batch di forma (B, 2m+1, d).
 
     batch[:, 0]      = il punto
     batch[:, 1:m+1]  = i suoi m vicini piu' vicini            -> attrazione (+beta)
     batch[:, m+1:]   = gli m vicini piu' lontani tra i primi K -> repulsione (-gamma)
     Senza la repulsione la soluzione banale sarebbe mandare tutti i punti nello stesso z.
+    neighbor_weights (B, m) serve alla nostra variante: un peso per ogni vicino attratto.
+    Con None la loss e' quella originale degli autori.
     Ritorna (loss totale, ricostruzione, attrazione, repulsione).
     """
     B, _, d = batch.shape
@@ -113,7 +116,14 @@ def nnae_loss(model: TiedAutoencoder, batch: torch.Tensor, m: int, depth: int, r
 
     near = model.encode(batch[:, 1:m + 1, :].reshape(-1, d), depth).reshape(B, m, -1)
     far = model.encode(batch[:, m + 1:, :].reshape(-1, d), depth).reshape(B, m, -1)
-    attract = torch.mean((z.unsqueeze(1) - near) ** 2)   # media dei quadrati, come nel codice TF
+    sq_near = (z.unsqueeze(1) - near) ** 2               # (B, m, d'): scarti da ogni vicino
+    if neighbor_weights is None:
+        attract = torch.mean(sq_near)                    # media dei quadrati, come nel codice TF
+    else:
+        # prima la media sulle coordinate (un valore per vicino), poi il peso di quel vicino.
+        # Non dividiamo per la somma dei pesi: pesi piccoli = attrazione piu' debole in totale,
+        # per questo nell'ablation serve il controllo con pesi uniformi.
+        attract = torch.mean(sq_near.mean(dim=2) * neighbor_weights)
     repel = torch.mean((z.unsqueeze(1) - far) ** 2)
     cost = recon_cost + regu1 * attract - regu2 * repel
     return cost, recon_cost, attract, repel
@@ -165,10 +175,12 @@ def train_stage(loss_fn, params, loader, epochs, learning_rate, device, desc="",
 
 
 def train_nnae(data_nn: np.ndarray, dims: list[int], m: int, cfg: TrainConfig, seed: int,
-               device=None, return_history=False, return_model=False):
+               neighbor_weights: np.ndarray | None = None, device=None, return_history=False,
+               return_model=False):
     """Addestra NNAE come NNAEDimReduction di nnae3.py.
 
     data_nn: tensore (n, 2m+1, d) costruito da neighbors.build_neighbor_tensor.
+    neighbor_weights: (n, m), solo per la variante pesata; None = NNAE originale.
     Fasi: pretraining per depth = 1..L-1 (si allenano solo i pesi del layer nuovo),
     poi training globale su tutti i parametri. Su Cardio con L=3: 3 fasi x 300 epoche.
     Ritorna (latente, errore di ricostruzione per punto[, history per fase][, modello]).
@@ -180,13 +192,15 @@ def train_nnae(data_nn: np.ndarray, dims: list[int], m: int, cfg: TrainConfig, s
     torch.manual_seed(seed)
     model = TiedAutoencoder(dims, gen).to(device)
     X = torch.as_tensor(data_nn, dtype=torch.float32)
-    loader = make_loader(X, batch_size=cfg.batch_size, device=device)
+    # nella variante ogni punto si porta dietro i pesi dei suoi vicini, nello stesso ordine dei batch
+    tensors = [X] if neighbor_weights is None else [X, torch.as_tensor(neighbor_weights, dtype=torch.float32)]
+    loader = make_loader(*tensors, batch_size=cfg.batch_size, device=device)
     epochs = cfg.epochs or epochs_for(X.shape[0])
     L = model.n_weight_layers
 
     def loss_at(depth):
-        def f(xb):
-            return nnae_loss(model, xb, m, depth, cfg.regu1, cfg.regu2)[0]
+        def f(xb, wb=None):
+            return nnae_loss(model, xb, m, depth, cfg.regu1, cfg.regu2, wb)[0]
         return f
 
     stages = [(d, model.stage_parameters(d), f"pretraining layer {d}") for d in range(1, L + 1)]

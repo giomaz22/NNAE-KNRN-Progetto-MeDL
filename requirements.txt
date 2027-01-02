@@ -4,9 +4,14 @@ numpy
 scikit-learn
 scipy
 pandas
+# serve a pandas per scrivere le tabelle dei file .md (to_markdown)
+tabulate
 matplotlib
 tqdm
 # kNN "largest" come baseline, stessa implementazione usata dagli autori
 pyod
 # notebook
 jupyter
+# interfaccia grafica (app/dashboard.py)
+streamlit>=1.40
+plotly>=5

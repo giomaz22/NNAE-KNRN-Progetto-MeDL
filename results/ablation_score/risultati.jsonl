@@ -1,0 +1,65 @@
+{"dataset":"cardio","seed":0,"metodo":"solo k-distance","auc":0.9614322988,"ap":0.7500240061}
+{"dataset":"cardio","seed":0,"metodo":"solo errore","auc":0.6907854985,"ap":0.2206106245}
+{"dataset":"cardio","seed":0,"metodo":"KNRN","auc":0.9611370503,"ap":0.7246837875}
+{"dataset":"cardio","seed":0,"metodo":"somma normalizzata","auc":0.9585759407,"ap":0.6864552183}
+{"dataset":"cardio","seed":0,"metodo":"somma dei ranghi","auc":0.8841956193,"ap":0.5225130221}
+{"dataset":"cardio","seed":2,"metodo":"solo k-distance","auc":0.9631488602,"ap":0.7595724515}
+{"dataset":"cardio","seed":2,"metodo":"solo errore","auc":0.6733486679,"ap":0.2036847604}
+{"dataset":"cardio","seed":2,"metodo":"KNRN","auc":0.9622116177,"ap":0.7216813588}
+{"dataset":"cardio","seed":2,"metodo":"somma normalizzata","auc":0.9569211755,"ap":0.671693491}
+{"dataset":"cardio","seed":2,"metodo":"somma dei ranghi","auc":0.8758273826,"ap":0.5056103108}
+{"dataset":"cardio","seed":1,"metodo":"solo k-distance","auc":0.9701695963,"ap":0.8250315552}
+{"dataset":"cardio","seed":1,"metodo":"solo errore","auc":0.6478234002,"ap":0.2214845516}
+{"dataset":"cardio","seed":1,"metodo":"KNRN","auc":0.9691018951,"ap":0.7764992862}
+{"dataset":"cardio","seed":1,"metodo":"somma normalizzata","auc":0.9666025817,"ap":0.7500733582}
+{"dataset":"cardio","seed":1,"metodo":"somma dei ranghi","auc":0.8601105466,"ap":0.518713715}
+{"dataset":"cardio","seed":3,"metodo":"solo k-distance","auc":0.9574361439,"ap":0.7354301445}
+{"dataset":"cardio","seed":3,"metodo":"solo errore","auc":0.6944040099,"ap":0.2194198472}
+{"dataset":"cardio","seed":3,"metodo":"KNRN","auc":0.9574292777,"ap":0.7077642719}
+{"dataset":"cardio","seed":3,"metodo":"somma normalizzata","auc":0.9557127163,"ap":0.67677706}
+{"dataset":"cardio","seed":3,"metodo":"somma dei ranghi","auc":0.8835913897,"ap":0.5296704181}
+{"dataset":"cardio","seed":4,"metodo":"solo k-distance","auc":0.9635574018,"ap":0.7724485658}
+{"dataset":"cardio","seed":4,"metodo":"solo errore","auc":0.7137118923,"ap":0.2317778242}
+{"dataset":"cardio","seed":4,"metodo":"KNRN","auc":0.9629634716,"ap":0.7472921197}
+{"dataset":"cardio","seed":4,"metodo":"somma normalizzata","auc":0.9615009613,"ap":0.7174536169}
+{"dataset":"cardio","seed":4,"metodo":"somma dei ranghi","auc":0.8940950288,"ap":0.5559869844}
+{"dataset":"waveform_noise","seed":0,"metodo":"solo k-distance","auc":0.7322766465,"ap":0.4724514357}
+{"dataset":"waveform_noise","seed":0,"metodo":"solo errore","auc":0.7813565745,"ap":0.4901191912}
+{"dataset":"waveform_noise","seed":0,"metodo":"KNRN","auc":0.8245348118,"ap":0.5260768259}
+{"dataset":"waveform_noise","seed":0,"metodo":"somma normalizzata","auc":0.8206657227,"ap":0.5635325179}
+{"dataset":"waveform_noise","seed":0,"metodo":"somma dei ranghi","auc":0.8067200495,"ap":0.4995896601}
+{"dataset":"USPS","seed":2,"metodo":"solo k-distance","auc":0.9601147067,"ap":0.8505445494}
+{"dataset":"USPS","seed":2,"metodo":"solo errore","auc":0.8222233037,"ap":0.5391208403}
+{"dataset":"USPS","seed":2,"metodo":"KNRN","auc":0.9807836296,"ap":0.8681014732}
+{"dataset":"USPS","seed":2,"metodo":"somma normalizzata","auc":0.9851188248,"ap":0.854985948}
+{"dataset":"USPS","seed":2,"metodo":"somma dei ranghi","auc":0.9255604307,"ap":0.7349337388}
+{"dataset":"USPS","seed":0,"metodo":"solo k-distance","auc":0.9603318408,"ap":0.8098701931}
+{"dataset":"USPS","seed":0,"metodo":"solo errore","auc":0.8216954432,"ap":0.5205052805}
+{"dataset":"USPS","seed":0,"metodo":"KNRN","auc":0.9800348912,"ap":0.8307636478}
+{"dataset":"USPS","seed":0,"metodo":"somma normalizzata","auc":0.9835951422,"ap":0.82003445}
+{"dataset":"USPS","seed":0,"metodo":"somma dei ranghi","auc":0.9298974977,"ap":0.7138309022}
+{"dataset":"waveform_noise","seed":2,"metodo":"solo k-distance","auc":0.8931812289,"ap":0.7877924622}
+{"dataset":"waveform_noise","seed":2,"metodo":"solo errore","auc":0.8545036331,"ap":0.5604444209}
+{"dataset":"waveform_noise","seed":2,"metodo":"KNRN","auc":0.9071219162,"ap":0.7922449218}
+{"dataset":"waveform_noise","seed":2,"metodo":"somma normalizzata","auc":0.9032860666,"ap":0.7294977586}
+{"dataset":"waveform_noise","seed":2,"metodo":"somma dei ranghi","auc":0.908296936,"ap":0.7110194006}
+{"dataset":"waveform_noise","seed":1,"metodo":"solo k-distance","auc":0.8041223749,"ap":0.669935873}
+{"dataset":"waveform_noise","seed":1,"metodo":"solo errore","auc":0.8547130426,"ap":0.5621885299}
+{"dataset":"waveform_noise","seed":1,"metodo":"KNRN","auc":0.8441461745,"ap":0.6866951003}
+{"dataset":"waveform_noise","seed":1,"metodo":"somma normalizzata","auc":0.8763354008,"ap":0.6588523778}
+{"dataset":"waveform_noise","seed":1,"metodo":"somma dei ranghi","auc":0.8624179813,"ap":0.6530649082}
+{"dataset":"waveform_noise","seed":3,"metodo":"solo k-distance","auc":0.8561506552,"ap":0.598888232}
+{"dataset":"waveform_noise","seed":3,"metodo":"solo errore","auc":0.854510281,"ap":0.5604711346}
+{"dataset":"waveform_noise","seed":3,"metodo":"KNRN","auc":0.8600912095,"ap":0.6277003692}
+{"dataset":"waveform_noise","seed":3,"metodo":"somma normalizzata","auc":0.8755442984,"ap":0.6232675457}
+{"dataset":"waveform_noise","seed":3,"metodo":"somma dei ranghi","auc":0.8876534838,"ap":0.6356331008}
+{"dataset":"USPS","seed":1,"metodo":"solo k-distance","auc":0.9877506402,"ap":0.9250703255}
+{"dataset":"USPS","seed":1,"metodo":"solo errore","auc":0.7979791551,"ap":0.4590475075}
+{"dataset":"USPS","seed":1,"metodo":"KNRN","auc":0.9925201036,"ap":0.9292389456}
+{"dataset":"USPS","seed":1,"metodo":"somma normalizzata","auc":0.9868446667,"ap":0.8507244347}
+{"dataset":"USPS","seed":1,"metodo":"somma dei ranghi","auc":0.9240685695,"ap":0.7456424546}
+{"dataset":"waveform_noise","seed":4,"metodo":"solo k-distance","auc":0.5,"ap":0.0991825613}
+{"dataset":"waveform_noise","seed":4,"metodo":"solo errore","auc":0.8549556916,"ap":0.5620273446}
+{"dataset":"waveform_noise","seed":4,"metodo":"KNRN","auc":0.5,"ap":0.0991825613}
+{"dataset":"waveform_noise","seed":4,"metodo":"somma normalizzata","auc":0.8549556916,"ap":0.5620273413}
+{"dataset":"waveform_noise","seed":4,"metodo":"somma dei ranghi","auc":0.8549556916,"ap":0.5620273413}
